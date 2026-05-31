@@ -1,0 +1,6 @@
+{
+  "name": "Smart Postal Delivery System",
+  "description": "Enterprise-grade intelligent postal, kuryer va dron orqali yetkazib berish boshqaruv tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
